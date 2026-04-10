@@ -1,0 +1,23 @@
+# Virtual Environment
+venvSS/
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Optional: file besar / media
+*.mp3
+*.wav
+*.mp4
